@@ -1,7 +1,7 @@
 {
-  "version": "0.19.11",
+  "version": "0.1.0",
   "platform": "win32-x64",
-  "bytes": 1325794,
-  "sha256": "483de3fd9bf9591d8c1a0a2641a226d559b0439a8cedc60d2aae927b6701adf2",
-  "sourceHash": "4e293caf2fdd0291936b25a66306225f5e9210f98b2ebcde5cf267382df522f0"
+  "bytes": 8968401,
+  "sha256": "8ad17b37e1ab9bad42b116c312e72beb6b500d129b3f7fd976c326dcee0c5832",
+  "sourceHash": "fbd7d8ee69a35db0194e04e3941537999e13a37c1ffc7d9f5151ad7969e670d9"
 }
